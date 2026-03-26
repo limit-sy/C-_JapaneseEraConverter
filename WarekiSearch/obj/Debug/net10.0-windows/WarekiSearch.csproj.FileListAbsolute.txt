@@ -1,0 +1,17 @@
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\bin\Debug\net10.0-windows\WarekiSearch.exe
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\bin\Debug\net10.0-windows\WarekiSearch.deps.json
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\bin\Debug\net10.0-windows\WarekiSearch.runtimeconfig.json
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\bin\Debug\net10.0-windows\WarekiSearch.dll
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\bin\Debug\net10.0-windows\WarekiSearch.pdb
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\WarekiSearch.Form1.resources
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\WarekiSearch.csproj.GenerateResource.cache
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\WarekiSearch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\WarekiSearch.AssemblyInfoInputs.cache
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\WarekiSearch.AssemblyInfo.cs
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\WarekiSearch.csproj.CoreCompileInputs.cache
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\WarekiSearch.dll
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\refint\WarekiSearch.dll
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\WarekiSearch.pdb
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\WarekiSearch.genruntimeconfig.cache
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\obj\Debug\net10.0-windows\ref\WarekiSearch.dll
+C:\Users\tanre\Documents\cs_practice\WarekiSearch\WarekiSearch\bin\Debug\net10.0-windows\wareki.csv
